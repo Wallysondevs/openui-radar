@@ -2,7 +2,7 @@
 
 **Zero-Chat Competitive Intelligence, Pricing Teardown & SaaS Unit-Economics War-Room Powered by OpenUI Lang 1.0 + Monid Tool Layer**
 
-**Live Executive War-Room:** [https://wallysondevs.github.io/openui-radar/](https://wallysondevs.github.io/openui-radar/) · **1080p Showcase Video:** [Watch Demo MP4](https://github.com/Wallysondevs/openui-radar/releases/tag/v1.0.0)
+**Live Executive War-Room:** [https://openui-radar.wallyson.cyou/](https://openui-radar.wallyson.cyou/) · **1080p Showcase Video:** [Watch Demo MP4](https://github.com/Wallysondevs/openui-radar/releases/tag/v1.0.0)
 
 Built for the **OpenUI "Burn the Chat" Buildathon — Track 02: Application ("Slow Burn") + Monid Tool Gateway Integration**.
 
